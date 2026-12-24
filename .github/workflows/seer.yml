@@ -8,7 +8,7 @@ on:
 
 jobs:
   send_web_api_enterprise_code_changes:
-    runs-on: self-hosted-linux-vm-001
+    runs-on: [self-hosted, Linux, X64]
 
     steps:
       - name: Checkout code
